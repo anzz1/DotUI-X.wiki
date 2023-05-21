@@ -1,6 +1,6 @@
 Welcome to the DotUI-X wiki!
 
-![image](https://github.com/anzz1/DotUI-X/assets/13628128/8cd3c25d-d078-49f3-9dee-820299cce81e)
+![image](https://github.com/anzz1/DotUI-X/assets/13628128/7f50336c-fa24-44d6-9d4c-6c26d8d6b618)
 
 [Installation](Installation)
 
