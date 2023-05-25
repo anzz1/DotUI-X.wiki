@@ -8,3 +8,9 @@
 2. Copy everything inside **_base_** to your SD card.
 3. Optionally pick whatever you want from **_extras_** and copy them to your SD card. If unsure, just send everything.
 4. Insert the SD card to your Miyoo Mini+ and power it on.
+
+**Over-The-Air Update**
+
+If you installed **_extras_** , there is a "OTA Update" option under the "Tools" menu.  
+With OTA update, you can update with a single button press through WiFi.  
+The update process is automatic and takes less than one minute.
