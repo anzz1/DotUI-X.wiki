@@ -8,4 +8,4 @@ Welcome to the DotUI-X wiki!
 
 [Formatting an SD card](fat32format)
 
-[Data Assets](Assets)
+[Data Files](Assets)
