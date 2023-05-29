@@ -11,6 +11,6 @@
 
 **Over-The-Air Update**
 
-If you installed **_extras_** , there is a "OTA Update" option under the "Tools" menu.  
+If you installed **_extras_** , there is an "OTA Update" option under the "Tools" menu.  
 With OTA update, you can update with a single button press through WiFi.  
 The update process is automatic and takes less than one minute.
