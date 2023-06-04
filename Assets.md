@@ -46,6 +46,11 @@
 | bios_CD_U.bin | C6D10268 | 2efd74e3232ff260e371b99f84024f7f |
 | bios_MD.bin | 3F888CF4 | d3293ebaaa7f4eb2a6766b68a0fb4609 |
 
+#### NG
+| File &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | &nbsp; &nbsp; CRC-32 &nbsp; &nbsp; | MD5 |
+| :-- | :-: | :-: |
+| neogeo.zip | 4C8E3AC8 | 93adcaa22d652417cbc3927d46b11806 |
+
 #### PCE
 | File &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | &nbsp; &nbsp; CRC-32 &nbsp; &nbsp; | MD5 |
 | :-- | :-: | :-: |
