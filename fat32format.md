@@ -8,7 +8,11 @@
         | Card capacity | Allocation unit size |
         |---|---|
         | <= 128GB | 512 |
-        |  > 128GB | 4096 |
+        | 256 GB - 1TB | 4096 |
+        |  1.5TB - 2TB | 8192 |
+        |  2.5TB - 4TB | 16384 |
+        |  4.5TB - 8TB | 32768 |
+        |  8.5TB - 16TB | 65536 |
     - Volume label  
         `MMP`
     - Quick Format:  
